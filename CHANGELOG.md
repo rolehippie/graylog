@@ -1,5 +1,28 @@
 # Changelog
 
+## [7.1.0](https://github.com/rolehippie/graylog/compare/v7.0.0...v7.1.0) (2026-12-07)
+
+* automated readme update [skip ci] ([5b14634](https://github.com/rolehippie/graylog/commit/5b14634cbcc7d2db27957a8ae03e849b0f885f53))
+* automated release update [skip ci] ([122272e](https://github.com/rolehippie/graylog/commit/122272ef8234bcc8dc419f7c128dae1e39dbbc74))
+* automated release update [skip ci] ([a7bb2ba](https://github.com/rolehippie/graylog/commit/a7bb2badc40cc5a8ce1821f7a8cd4737d6a31bb6))
+
+### Features
+
+* extend arch detection list to all available values ([2cba621](https://github.com/rolehippie/graylog/commit/2cba621604adfb4249cb15d72fa4d6f7fcc3a006))
+
+### Dependencies
+
+* **minor:** update dependency community.general to >=14.1.0,<14.2.0 ([#183](https://github.com/rolehippie/graylog/issues/183)) ([daee7c7](https://github.com/rolehippie/graylog/commit/daee7c7471d8a6ad285d7de7980b9d4ad1ca6bce))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#182](https://github.com/rolehippie/graylog/issues/182)) ([d911847](https://github.com/rolehippie/graylog/commit/d911847310b2bfd5a03e2e5329b5a086e9ee3ab8))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#178](https://github.com/rolehippie/graylog/issues/178)) ([8152ede](https://github.com/rolehippie/graylog/commit/8152ede7e3afaa205eae367ab8f20a47782bbace))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#179](https://github.com/rolehippie/graylog/issues/179)) ([3f60c42](https://github.com/rolehippie/graylog/commit/3f60c421bfb383512a43e2f6430f3f809f14fa85))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#180](https://github.com/rolehippie/graylog/issues/180)) ([2edff4d](https://github.com/rolehippie/graylog/commit/2edff4d5490c2e2b33228886d25e66045e938c1d))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#186](https://github.com/rolehippie/graylog/issues/186)) ([5116303](https://github.com/rolehippie/graylog/commit/5116303627888aaab8ab2a142b1369328db5c1bf))
+* **mise:** update dependency prek to v0.5.12 ([#181](https://github.com/rolehippie/graylog/issues/181)) ([a5a60ce](https://github.com/rolehippie/graylog/commit/a5a60ce373a9fc820f12b0adf5c314f962d1deb2))
+* **mise:** update dependency prek to v0.6.0 ([#184](https://github.com/rolehippie/graylog/issues/184)) ([c5827ca](https://github.com/rolehippie/graylog/commit/c5827ca8707002726b082af6811747c8292d4e08))
+* **mise:** update dependency prek to v0.6.1 ([#187](https://github.com/rolehippie/graylog/issues/187)) ([c34c9e2](https://github.com/rolehippie/graylog/commit/c34c9e213d396e7432be065f1b4ecabb28d20432))
+* **patch:** update dependency graylog2/graylog2-server to v7.2.3 ([#185](https://github.com/rolehippie/graylog/issues/185)) ([ba91a3d](https://github.com/rolehippie/graylog/commit/ba91a3d06fd867c13b219d8c75b6188890fc6f8f))
+
 ## [7.0.0](https://github.com/rolehippie/graylog/compare/v6.8.1...v7.0.0) (2026-11-16)
 
 * automated readme update [skip ci] ([f6b6d19](https://github.com/rolehippie/graylog/commit/f6b6d19672f17bfc58d2a9a3b8bc5539a2a6bc67))
